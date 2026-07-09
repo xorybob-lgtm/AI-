@@ -1,0 +1,8 @@
+services:
+    - type: web
+    name: al-shaigi-ai
+    env: python
+    buildCommand: |
+      apt-get update && apt-get install -y libjpeg-dev zlib1g-dev tesseract-ocr
+      pip install -r requirements.txt
+    startCommand: gunicorn app:app
