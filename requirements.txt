@@ -1,5 +1,0 @@
-torch==2.0.1
-torchvision==0.15.2 
-torchaudio==2.0.2
-diffusers==0.21.4
-xformers==0.0.21
